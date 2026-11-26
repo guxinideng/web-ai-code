@@ -18,6 +18,8 @@ CREATE TABLE `User` (
   `age` tinyint(4) NOT NULL COMMENT '年龄',
   `gender` tinyint(4) DEFAULT 1 COMMENT '性别',
   `create_time` datetime DEFAULT NULL COMMENT '创建时间',
+  `password` varchar(20) DEFAULT NULL COMMENT '密码',
+  `name` varchar(10) DEFAULT NULL COMMENT '姓名',
   PRIMARY KEY (`id`),
   UNIQUE KEY `username` (`username`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci COMMENT='User表单';
