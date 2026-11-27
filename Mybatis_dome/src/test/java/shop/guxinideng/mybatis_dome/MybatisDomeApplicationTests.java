@@ -18,11 +18,11 @@ class MybatisDomeApplicationTests {
     void TestinsertById() {
         User user = new User();
         user.setId(5);
-        user.setUsername("admin");
-        user.setName("lijie");
-        user.setPassword("123456");
-        user.setAge(18);
-        user.setCreate_time(LocalDateTime.of(2200, 5, 4,3,3));
+        user.setUsername("adi'jn");
+        user.setName("lijicde");
+        user.setPassword("12dc3456");
+        user.setAge(48);
+        user.setCreate_time(LocalDateTime.of(2100, 5, 4,3,3));
         usermapper.insertById(user);
     }
     @Test
@@ -30,7 +30,13 @@ class MybatisDomeApplicationTests {
         usermapper.deleteById(1);
     }
     @Test
-    void TestupdateById() {}
+    void TestupdateById() {
+        User user = new User();
+        user.setId(2);
+        user.setName("dwd");
+        user.setPassword("123456");
+        usermapper.update(user);
+    }
     @Test
     void testFindAll() {
         List<User> users = usermapper.findall();
