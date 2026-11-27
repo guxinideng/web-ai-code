@@ -58,3 +58,16 @@
 2026-11-26 18:38:08 | db02 | insert into User(username, password, name, age, create_time) values('admin', '123456', null, 18, '2200-05-04 03:03:00') | 失败(错误码 1062)
 2026-11-26 18:39:01 | db02 | delete from User where id = 1
 2026-11-26 18:39:02 | db02 | insert into User(username, password, name, age, create_time) values('admin', '123456', 'lijie', 18, '2200-05-04 03:03:00') | 失败(错误码 1062)
+2026-11-27 08:34:06 | db02 | delete from User where id = 1
+2026-11-27 08:34:07 | db02 | insert into User(username, password, name, age, create_time) values('admin', '123456', 'lijie', 18, '2200-05-04 03:03:00') | 失败(错误码 1062)
+2026-11-27 08:34:40 | db02 | delete from User where id = 1
+2026-11-27 08:34:40 | db02 | insert into User(username, password, name, age, create_time) values('admin', '123456', 'lijie', 18, '2200-05-04 03:03:00') | 失败(错误码 1062)
+2026-11-27 09:05:37 | db02 | delete from User where id = 1
+2026-11-27 09:05:38 | db02 | update User set name = 'dwd',password = '123456' where id = 2
+2026-11-27 09:05:38 | db02 | insert into User(username, password, name, age, create_time) values('admin', '123456', 'lijie', 18, '2200-05-04 03:03:00') | 失败(错误码 1062)
+2026-11-27 09:06:07 | db02 | delete from User where id = 1
+2026-11-27 09:06:07 | db02 | update User set name = 'dwd',password = '123456' where id = 2
+2026-11-27 09:06:07 | db02 | insert into User(username, password, name, age, create_time) values('admin', '123456', 'lijie', 18, '2200-05-04 03:03:00') | 失败(错误码 1062)
+2026-11-27 09:10:42 | db02 | delete from User where id = 1
+2026-11-27 09:10:42 | db02 | update User set name = 'dwd',password = '123456' where id = 2
+2026-11-27 09:10:42 | db02 | insert into User(username, password, name, age, create_time) values('adi''jn', '12dc3456', 'lijicde', 48, '2100-05-04 03:03:00')
