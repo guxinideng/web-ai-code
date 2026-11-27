@@ -10,6 +10,7 @@
         <module name="maven_model_1" />
         <module name="demo" />
         <module name="maven_model_2" />
+        <module name="JDBC_dome" />
         <module name="maven_model_3" />
       </profile>
       <profile name="Gradle Imported" enabled="true">
@@ -20,11 +21,22 @@
         <module name="springboot-web-01.main" />
         <module name="springboot-web-01.test" />
       </profile>
+      <profile name="Annotation profile for Mybatis_dome" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/develop/apache-maven-3.10.0/maven_repo/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+          <entry name="$USER_HOME$/develop/apache-maven-3.10.0/maven_repo/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="Mybatis_dome" />
+      </profile>
     </annotationProcessing>
     <bytecodeTargetLevel target="17" />
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Mybatis_dome" options="-parameters" />
       <module name="demo" options="-parameters" />
       <module name="springboot-web-01" options="-parameters" />
       <module name="springboot-web-01.main" options="-parameters" />

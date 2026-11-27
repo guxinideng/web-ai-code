@@ -9,3 +9,6 @@ out/
 
 # macOS
 .DS_Store
+
+# 含数据库密码，不提交
+Mybatis_dome/src/main/resources/application.properties

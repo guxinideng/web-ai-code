@@ -9,6 +9,8 @@
         <option value="$PROJECT_DIR$/maven_model_1/pom.xml" />
         <option value="$PROJECT_DIR$/maven_model_2/pom.xml" />
         <option value="$PROJECT_DIR$/maven_model_3/pom.xml" />
+        <option value="$PROJECT_DIR$/JDBC_dome/pom.xml" />
+        <option value="$PROJECT_DIR$/Mybatis_dome/pom.xml" />
       </list>
     </option>
   </component>
