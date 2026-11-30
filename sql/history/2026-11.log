@@ -71,3 +71,22 @@
 2026-11-27 09:10:42 | db02 | delete from User where id = 1
 2026-11-27 09:10:42 | db02 | update User set name = 'dwd',password = '123456' where id = 2
 2026-11-27 09:10:42 | db02 | insert into User(username, password, name, age, create_time) values('adi''jn', '12dc3456', 'lijicde', 48, '2100-05-04 03:03:00')
+2026-11-30 08:26:05 | db02 | INSERT INTO `db02`.`User` (`id`, `username`, `age`, `gender`, `create_time`, `password`, `name`) VALUES (1, 'awd', 12, 2, '222-2-1', '12dc3456', 'awd')
+2026-11-30 08:28:00 | db02 | delete from User where id = 1
+2026-11-30 08:31:44 | db02 | insert into User(username, password, name, age, create_time) values('adi''jn', '12dc3456', 'lijicde', 48, '2100-05-04 03:03:00') | 失败(错误码 1062)
+2026-11-30 08:32:05 | db02 | insert into User(username, password, name, age, create_time) values('adi''jn', '12dc3456', 'lijicde', 48, '2100-05-04 03:03:00') | 失败(错误码 1062)
+2026-11-30 08:34:08 | db02 | insert into User(username, password, name, age, create_time) values('adi''jn', '12dc3456', 'lijicde', 48, '2100-05-04 03:03:00') | 失败(错误码 1062)
+2026-11-30 08:34:38 | db02 | insert into User(username, password, name, age, create_time) values('adijn', '12dc3456', 'lijicde', 48, '2100-05-04 03:03:00')
+2026-11-30 08:38:03 | db02 | insert into User(id,username, password, name, age, create_time) values(4,'ijn', '12dc3456', 'lijicde', 48, '2100-05-04 03:03:00')
+2026-11-30 08:40:30 | db02 | insert into User(id,username, password, name, age, create_time) values(7,'ijadan', '1adc3456', 'ladicde', 43, '2120-05-04 03:03:00')
+2026-11-30 08:47:18 | db02 | update User set name = 'dwd',password = '12w6' where id = 2
+2026-11-30 08:48:27 | db02 | update User set name = 'dwd',password = '12w6' where id = 2
+2026-11-30 16:08:22 | db02 | CREATE DATABASE `tlias` | 失败(错误码 1044)
+2026-11-30 16:08:35 | db02 | CREATE DATABASE `tlias` | 失败(错误码 1044)
+2026-11-30 16:09:48 | db03 | CREATE DATABASE `tlias` | 失败(错误码 1044)
+2026-11-30 16:47:44 | db04 | CREATE DATABASE tlias-ai | 失败(错误码 1064)
+2026-11-30 16:47:44 | db04 | DROP DATABASE db04
+2026-11-30 16:48:27 | javalearn | CREATE DATABASE tlias-ai | 失败(错误码 1064)
+2026-11-30 16:48:27 | javalearn | DROP DATABASE db04 | 失败(错误码 1008)
+2026-11-30 16:50:38 | tlias-ai | CREATE TABLE dept ( id int unsigned PRIMARY KEY AUTO_INCREMENT COMMENT 'ID, 主键', name varchar(10) NOT NULL UNIQUE COMMENT '部门名称', create_time datetime DEFAULT NULL COMMENT '创建时间', update_time datetime DEFAULT NULL COMMENT '修改时间' ) COMMENT '部门表'
+2026-11-30 16:50:38 | tlias-ai | INSERT INTO dept VALUES (1,'学工部','2024-09-25 09:47:40','2024-09-25 09:47:40'), (2,'教研部','2024-09-25 09:47:40','2024-09-09 15:17:04'), (3,'咨询部','2024-09-25 09:47:40','2024-09-30 21:26:24'), (4,'就业部','2024-09-25 09:47:40','2024-09-25 09:47:40'), (5,'人事部','2024-09-25 09:47:40','2024-09-25 09:47:40'), (6,'行政部','2024-11-30 20:56:37','2024-09-30 20:56:37')
