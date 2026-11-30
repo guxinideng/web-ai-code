@@ -6,5 +6,15 @@
     <select id="findall" resultType="shop.guxinideng.mybatis_dome.pojo.User">
         select * from User
     </select>
+    <delete id="deleteById" >
+        delete from User where id = #{id}
+    </delete>
+    <insert id="insertById">
+        insert into User(id,username, password, name, age, create_time) values(#{id},#{username}, #{password}, #{name}, #{age}, #{create_time})
+    </insert>
+    <update id="updateById">
+        update User set name = #{name},password = #{password} where id = #{id}
+    </update>
+
 </mapper>
 

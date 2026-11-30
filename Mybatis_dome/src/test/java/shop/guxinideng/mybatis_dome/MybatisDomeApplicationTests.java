@@ -17,25 +17,25 @@ class MybatisDomeApplicationTests {
     @Test
     void TestinsertById() {
         User user = new User();
-        user.setId(5);
-        user.setUsername("adi'jn");
-        user.setName("lijicde");
-        user.setPassword("12dc3456");
-        user.setAge(48);
-        user.setCreate_time(LocalDateTime.of(2100, 5, 4,3,3));
+        user.setId(7);
+        user.setUsername("ijadan");
+        user.setName("ladicde");
+        user.setPassword("1adc3456");
+        user.setAge(43);
+        user.setCreate_time(LocalDateTime.of(2120, 5, 4,3,3));
         usermapper.insertById(user);
     }
     @Test
     void TestdeleteById() {
-        usermapper.deleteById(1);
+        usermapper.deleteById(3);
     }
     @Test
     void TestupdateById() {
         User user = new User();
         user.setId(2);
         user.setName("dwd");
-        user.setPassword("123456");
-        usermapper.update(user);
+        user.setPassword("12w6");
+        usermapper.updateById(user);
     }
     @Test
     void testFindAll() {
