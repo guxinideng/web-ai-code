@@ -1,6 +1,6 @@
 # web-ai-code · Java Web 学习练习
 
-跟着黑马程序员新版 JavaWeb 课程边学边敲的练习仓库，从 HTML/CSS 到 Maven、JDBC、Spring Boot、MyBatis，一个知识点一个模块。目前学到 MyBatis 的 XML 映射，每天的进度见 [`progress/javaweb.md`](progress/javaweb.md)。
+跟着黑马程序员新版 JavaWeb 课程边学边敲的练习仓库，从 HTML/CSS 到 Maven、JDBC、Spring Boot、MyBatis，一个知识点一个模块。目前学到 MyBatis 的 XML 映射（全课 200 节，已完成 72 节）。
 
 ## 技术栈
 
@@ -22,7 +22,6 @@
 | `springboot-web-01/` | 分层案例：Controller → Service → Dao，从文本文件读用户数据，返回 JSON，前端页面用 fetch 渲染成表格（Gradle 版） |
 | `springboot-web-maven/` | 同一个案例的 Maven 版 |
 | `Mybatis_dome/` | MyBatis 增删改查：先用注解写，再改成 Mapper XML 映射，用 `@SpringBootTest` 测试 |
-| `study-board/` | 自己的打卡板：Spring Boot + MyBatis + MySQL，网页打卡、周目标，问 AI 接 DeepSeek 并能调用工具改进度；部署步骤见它的 README |
 | `sql/` | 数据库表结构（`schema/`）和每天的建表、改表、增删改记录（`history/`） |
 
 ## 运行
