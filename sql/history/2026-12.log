@@ -1,0 +1,11 @@
+# 操作记录(北京时间 | 库 | SQL) —— 只记 javauser 的建/删/改表和增/删/改数据
+2026-12-03 11:40:32 | tlias-ai | DELETE FROM dept WHERE id = null
+2026-12-03 11:41:14 | tlias-ai | DELETE FROM dept WHERE id = null
+2026-12-03 15:46:28 | tlias-ai | insert into dept(name,create_time,update_time) values('营销部','2026-12-03 15:44:50','2026-12-03 15:44:50')
+2026-12-03 15:46:36 | tlias-ai | insert into dept(name,create_time,update_time) values('营销部','2026-12-03 15:46:34','2026-12-03 15:46:34') | 失败(错误码 1062)
+2026-12-03 15:46:48 | tlias-ai | insert into dept(name,create_time,update_time) values('营销部','2026-12-03 15:46:48','2026-12-03 15:46:48') | 失败(错误码 1062)
+2026-12-03 15:47:18 | tlias-ai | insert into dept(name,create_time,update_time) values('营销部','2026-12-03 15:47:18','2026-12-03 15:47:18') | 失败(错误码 1062)
+2026-12-03 15:47:21 | tlias-ai | insert into dept(name,create_time,update_time) values('营销部','2026-12-03 15:47:22','2026-12-03 15:47:22') | 失败(错误码 1062)
+2026-12-03 15:48:10 | tlias-ai | insert into dept(name,create_time,update_time) values('管理部','2026-12-03 15:48:10','2026-12-03 15:48:10')
+2026-12-03 15:49:35 | tlias-ai | ALTER TABLE dept AUTO_INCREMENT = 8
+2026-12-03 18:08:31 | tlias-ai | UPDATE dept SET name = '老铁部',update_time = '2026-12-03 18:08:28' WHERE id = 1
